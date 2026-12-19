@@ -1,0 +1,8 @@
+WireGuard Tunnel for Android 1.0.20260102 — Copyright WireGuard LLC.
+Apache License 2.0, included as Apache-2.0. Official library:
+https://www.wireguard.com/embedding/
+https://git.zx2c4.com/wireguard-android/
+Userspace WireGuard implementation: https://git.zx2c4.com/wireguard-go/
+AndroidX Collection 1.5.0 and Annotation 1.9.1 — Apache 2.0.
+Kotlin Standard Library 1.9.24 — Apache 2.0, https://github.com/JetBrains/kotlin
+Android desugar_jdk_libs 2.1.5 — https://github.com/google/desugar_jdk_libs

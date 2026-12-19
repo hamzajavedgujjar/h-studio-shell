@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">H Studio Shell</string>
+    <color name="studio_shell_bg">#0b1626</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#08121F</item>
+        <item name="android:statusBarColor">#08121F</item>
+        <item name="android:navigationBarColor">#08121F</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#00F0FF</item>
+    </style>
+    <string name="paste_text">Paste</string>
+    <string name="copy_text">Copy</string>
+    <string name="text_selection_more">More</string>
+    <color name="ink">#05080D</color>
+</resources>

@@ -1,0 +1,6 @@
+Official mobile artwork: kali-wallpapers-mobile-2023 version 2026.3.0.
+Source: https://gitlab.com/kalilinux/packages/kali-wallpapers
+Package: https://kali.download/kali/pool/main/k/kali-wallpapers/kali-wallpapers-mobile-2023_2026.3.0_all.deb
+SHA-256: 41decedbfa770d09475a5728300cd6cdf1dd0a46c12bedee6e5d1cfc62d7d867 (matched authenticated Kali Packages.gz)
+Original PNG sources are retained in docs/wallpapers/. Runtime WebP copies are optimized for portrait mobile display. Official artwork is GPL-3.0-or-later; copyright and license accompany it.
+Original custom wallpaper artwork is generated for this app, not official Kali artwork. Kali trademarks belong to their owners; this independent app is not an official Kali product.

@@ -1,0 +1,105 @@
+Installable tools	7zip	7zip	7zip
+Installable tools	afflib-tools	afflib	afflib-tools
+Installable tools	apktool	apktool	apktool
+Installable tools	bind9-dnsutils	bind9	bind9-dnsutils
+Installable tools	bind9-host	bind9	bind9-host
+Installable tools	binutils	binutils	binutils
+Installable tools	binwalk	binwalk	binwalk
+Installable tools	bzip2	bzip2	bzip2
+Installable tools	cabextract	cabextract	cabextract
+Installable tools	ccrypt	ccrypt	ccrypt
+Installable tools	chkrootkit	chkrootkit	chkrootkit
+Installable tools	clamav	clamav	clamav
+Installable tools	clang	llvm-defaults	clang
+Installable tools	coreutils	coreutils	coreutils
+Installable tools	curl	curl	curl
+Installable tools	diffutils	diffutils	diffutils
+Installable tools	exifprobe	exifprobe	exifprobe
+Installable tools	file	file	file
+Installable tools	findutils	findutils	findutils
+Installable tools	foremost	foremost	foremost
+Installable tools	fping	fping	fping
+Installable tools	gawk	gawk	gawk
+Installable tools	gcc	gcc	gcc
+Installable tools	gdb	gdb	gdb
+Installable tools	gddrescue	gddrescue	gddrescue
+Installable tools	git	git	git
+Installable tools	gitleaks	gitleaks	gitleaks
+Installable tools	graphviz	graphviz	graphviz
+Installable tools	gzip	gzip	gzip
+Installable tools	hashdeep	hashdeep	hashdeep
+Installable tools	hashrat	hashrat	hashrat
+Installable tools	htop	htop	htop
+Installable tools	iproute2	iproute2	iproute2
+Installable tools	iputils-ping	iputils-ping	iputils-ping
+Installable tools	jq	jq	jq
+Installable tools	less	less	less
+Installable tools	libimage-exiftool-perl	libimage-exiftool-perl	libimage-exiftool-perl
+Installable tools	lsof	lsof	lsof
+Installable tools	lz4	lz4	lz4
+Installable tools	make	make	make
+Installable tools	nano	nano	nano
+Installable tools	ncurses-hexedit	ncurses-hexedit	ncurses-hexedit
+Installable tools	net-tools	net-tools	net-tools
+Installable tools	nmap	nmap	nmap
+Installable tools	openssh-client	openssh	openssh-client
+Installable tools	openssl	openssl	openssl
+Installable tools	patch	patch	patch
+Installable tools	pdf-parser	pdf-parser	pdf-parser
+Installable tools	pdfid	pdfid	pdfid
+Installable tools	perl	perl	perl
+Installable tools	procps	procps	procps
+Installable tools	python3	python3	python3
+Installable tools	python3-pip	python-pip	python3-pip
+Installable tools	python3-venv	python3-venv	python3-venv
+Installable tools	ripgrep	ripgrep	ripgrep
+Installable tools	rkhunter	rkhunter	rkhunter
+Installable tools	rsync	rsync	rsync
+Installable tools	ruby	ruby	ruby
+Installable tools	scalpel	scalpel	scalpel
+Installable tools	shellcheck	shellcheck	shellcheck
+Installable tools	sleuthkit	sleuthkit	sleuthkit
+Installable tools	sqlite3	sqlite3	sqlite3
+Installable tools	testdisk	testdisk	testdisk
+Installable tools	tmux	tmux	tmux
+Installable tools	traceroute	traceroute	traceroute
+Installable tools	tree	tree	tree
+Installable tools	tshark	wireshark	tshark
+Installable tools	unhide	unhide	unhide
+Installable tools	unzip	unzip	unzip
+Installable tools	util-linux	util-linux	util-linux
+Installable tools	vim	vim	vim
+Installable tools	wget	wget	wget
+Installable tools	xxd	vim	xxd
+Installable tools	xz-utils	xz-utils	xz-utils
+Installable tools	yara	yara	yara
+Installable tools	zip	zip	zip
+Installable tools	zstd	zstd	zstd
+Information gathering	fping	fping	fping
+Information gathering	nmap	nmap	nmap
+Vulnerability analysis	nmap	nmap	nmap
+Web assessment	nmap	nmap	nmap
+Reverse engineering	apktool	apktool	apktool
+Reverse engineering	clang	llvm-defaults	clang
+Forensics	7zip	7zip	7zip
+Forensics	afflib-tools	afflib	afflib-tools
+Forensics	apktool	apktool	apktool
+Forensics	binwalk	binwalk	binwalk
+Forensics	cabextract	cabextract	cabextract
+Forensics	chkrootkit	chkrootkit	chkrootkit
+Forensics	exifprobe	exifprobe	exifprobe
+Forensics	foremost	foremost	foremost
+Forensics	gdb	gdb	gdb
+Forensics	hashdeep	hashdeep	hashdeep
+Forensics	pdf-parser	pdf-parser	pdf-parser
+Forensics	pdfid	pdfid	pdfid
+Forensics	rkhunter	rkhunter	rkhunter
+Forensics	scalpel	scalpel	scalpel
+Forensics	sleuthkit	sleuthkit	sleuthkit
+Forensics	unhide	unhide	unhide
+Forensics	yara	yara	yara
+Cryptography & steganography	ccrypt	ccrypt	ccrypt
+Hardware	binwalk	binwalk	binwalk
+Protection	clamav	clamav	clamav
+Incident response	hashrat	hashrat	hashrat
+VoIP	nmap	nmap	nmap

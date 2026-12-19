@@ -1,0 +1,5 @@
+H Studio Shell gives you a Linux terminal and a local workspace on Android without rooting your phone.
+
+Use the terminal, browse and edit files, and switch between light and dark themes. The app does not require an account for local work. The first Linux setup needs internet access and a separate download. Once setup is complete, the terminal works offline. The workspace is separate from your other Android apps.
+
+H Studio Shell is an independent app by Hamza AI Studio.

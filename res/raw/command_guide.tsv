@@ -1,0 +1,134 @@
+Linux basics	pwd	—	Print the current directory.	pwd
+Linux basics	ls	—	List files and directories, including hidden files.	ls -lah
+Linux basics	cd	—	Change the working directory within your Linux workspace.	cd /root
+Linux basics	mkdir	—	Create a practice directory.	mkdir -p ~/practice
+Linux basics	touch	—	Create an empty file if it does not exist.	touch ~/practice/notes.txt
+Linux basics	cp	—	Copy your own file to another path.	cp -i ~/practice/notes.txt ~/practice/notes-copy.txt
+Linux basics	mv	—	Rename your own practice file, prompting before overwriting.	mv -i ~/practice/notes-copy.txt ~/practice/notes-backup.txt
+Linux basics	cat	—	Display the contents of a readable text file.	cat /etc/os-release
+Linux basics	head	—	Show the first lines of a file.	head -n 5 /etc/os-release
+Linux basics	tail	—	Show the last lines of a text file.	tail -n 5 /etc/os-release
+Linux basics	grep	—	Find matching text in a local file.	grep -n '^NAME=' /etc/os-release
+Linux basics	wc	—	Count lines, words and bytes.	wc -l /etc/os-release
+Linux basics	sort	—	Sort lines of text.	sort /etc/os-release
+Linux basics	uniq	—	Remove adjacent duplicate lines in a text stream.	sort /etc/os-release | uniq
+Linux basics	echo	—	Print a message without changing the filesystem.	echo 'Hello Kali'
+Linux basics	printf	—	Print formatted output.	printf '%s\n' 'Hello Linux'
+Linux basics	whoami	—	Display the current Linux guest user.	whoami
+Linux basics	uname	—	Show the operating system kernel and architecture.	uname -m
+Linux basics	id	—	Display the Linux guest user and group IDs.	id
+Linux basics	date	—	Display the current date and time.	date
+Linux basics	history	—	Display recent commands in the current shell.	history 10
+Linux basics	clear	—	Clear the terminal screen.	clear
+Linux basics	help	—	Display Bash built-in command help.	help cd
+Linux basics	man	—	Read a manual page if the documentation is installed.	man ls
+Linux basics	command	—	Check whether a command is available.	command -v python3
+System & packages	apt-get update	—	Refresh package metadata from the configured signed Kali repositories.	apt-get update
+System & packages	apt-cache policy	—	Show available and installed package versions.	apt-cache policy git
+System & packages	dpkg-query	—	Show the installed version of a package.	dpkg-query -W git
+System & packages	dpkg architecture	—	Display the Linux guest package architecture.	dpkg --print-architecture
+System & packages	df	—	Show free space on the Linux workspace filesystem.	df -h /root
+System & packages	du	—	Estimate the disk space used by your files.	du -sh ~/practice
+System & packages	free	—	Show available memory if the guest exposes this information.	free -h
+System & packages	ls -l	—	View file permissions and ownership metadata.	ls -l ~/practice
+System & packages	chmod	—	Change permissions on your own practice file so only its owner can read/write.	chmod u=rw,go= ~/practice/notes.txt
+System & packages	sha256sum	—	Compute a SHA-256 checksum of a local file.	sha256sum /etc/os-release
+System & packages	ps	—	List visible Linux processes; Android may restrict visibility.	ps -ef
+Files & archives	7zip	7zip	Create or inspect archives containing your own files.	7z l archive.7z
+Files & archives	cabextract	cabextract	List the contents of a Windows cabinet archive you own.	cabextract -l archive.cab
+File analysis	binwalk	binwalk	Identify embedded file signatures in a firmware or binary sample you are authorized to analyze.	binwalk sample.bin
+File analysis	hashdeep	hashdeep	Calculate checksums for evidence copies or other local files.	hashdeep sample.bin
+File analysis	hashrat	hashrat	Hash local files for integrity comparisons.	hashrat sample.bin
+Defensive analysis	yara	yara	Match your own YARA rules against a local sample.	yara rules.yar sample.bin
+Defensive analysis	clamav	clamav	Scan a local file for known malware signatures. Signature data must be available.	clamscan sample.bin
+File analysis	testdisk	testdisk	Show the recovery tool version; low-level disk recovery requires privileges Android may not provide.	testdisk /version
+File analysis	exiftool	libimage-exiftool-perl	Read metadata from your own photo or document.	exiftool photo.jpg
+File analysis	file	file	Identify a local file's format without opening it as an executable.	file sample.bin
+Files & archives	tree	tree	Show a directory tree for your workspace.	tree -L 2 ~/practice
+Development	jq	jq	Format or query JSON in a local file.	jq . data.json
+Development	nano	nano	Open a text editor for a local practice document.	nano ~/practice/notes.txt
+Network diagnostics	curl	curl	Inspect a public website response header or an explicitly authorized endpoint.	curl -I https://example.com
+Network diagnostics	wget	wget	View download utility help without downloading files.	wget --help
+Development	git	git	Check the status of your local Git project.	git status
+Development	python3	python3	Use Python to run local programs; this example prints a message.	python3 -c "print('Hello Kali')"
+Development	make	make	Display build-tool help for local development projects.	make --help
+Files & archives	zip	zip	Create an archive of your own practice directory.	zip -r practice.zip practice
+Files & archives	unzip	unzip	List the entries in a ZIP archive before extraction.	unzip -l practice.zip
+System & packages	htop	htop	Monitor visible processes and resource use interactively.	htop
+Cryptography	openssl	openssl	Calculate a checksum of a local document.	openssl dgst -sha256 sample.bin
+Cryptography	ccrypt	ccrypt	Show encryption utility options for protecting your own files.	ccrypt --help
+File analysis	sleuthkit	sleuthkit	Inspect forensic tools for analysis of user-supplied disk images.	fsstat -V
+File analysis	gddrescue	gddrescue	Check the version of the file and disk recovery utility; physical disk access is restricted on rootless Android.	ddrescue --version
+Development	sqlite3	sqlite3	Inspect an example local database without modifying it.	sqlite3 -readonly example.db '.tables'
+File analysis	xxd	xxd	Display the first bytes of a local binary sample as hexadecimal.	xxd -l 64 sample.bin
+Development	vim	vim	Open a local practice file in the Vim text editor.	vim ~/practice/notes.txt
+System & packages	tmux	tmux	Display the version of the terminal multiplexer.	tmux -V
+Development	apktool	apktool	Check the Android package analysis utility version for your own applications.	apktool --version
+Defensive analysis	unhide	unhide	Read help for a defensive hidden-process detection utility; rootless restrictions apply.	unhide -h
+Defensive analysis	chkrootkit	chkrootkit	View the version of a defensive system integrity checker; rootless guest scope is limited.	chkrootkit -V
+Defensive analysis	rkhunter	rkhunter	View the version of a defensive rootkit checker; Android host inspection is restricted.	rkhunter --version
+File analysis	tshark	tshark	Read the headers in a packet capture file you already own; no live interception.	tshark -r sample.pcap -c 5
+Network diagnostics	nmap	nmap	Network inventory utility for authorized environments. This reference checks the installed version.	nmap --version
+Network diagnostics	fping	fping	Display the installed reachability utility version. Rootless packet permissions vary.	fping --version
+Network diagnostics	traceroute	traceroute	Display the installed route-diagnostic utility version.	traceroute --version
+Network diagnostics	dig	bind9-dnsutils	Look up a public hostname using the standard DNS record client.	dig example.com A
+Network diagnostics	host	bind9-host	Resolve a public hostname.	host example.com
+File analysis	afflib-tools	afflib-tools	Display the package version for Advanced Forensic Format image utilities.	dpkg-query -W afflib-tools
+File analysis	foremost	foremost	View the file recovery utility version for analyzing your own evidence images.	foremost -V
+File analysis	scalpel	scalpel	Check the installed file-carving utility package version.	dpkg-query -W scalpel
+File analysis	exifprobe	exifprobe	View image metadata utility help for reviewing your own files.	exifprobe -h
+Development	gdb	gdb	Display GNU debugger version for debugging your own software.	gdb --version
+System & packages	lsof	lsof	Show the open-file inspection utility version; process visibility may be limited.	lsof -v
+System & packages	procps	procps	Display visible process information.	ps -ef
+File analysis	ncurses-hexedit	ncurses-hexedit	Check the installed binary-file editor package version.	dpkg-query -W ncurses-hexedit
+File analysis	pdf-parser	pdf-parser	Display document-analysis help for reviewing a PDF you own.	pdf-parser --help
+File analysis	pdfid	pdfid	Inspect structural keywords in a local PDF for document triage.	pdfid sample.pdf
+Development	binutils	binutils	Read the header of your own executable file without running it.	readelf -h program.elf
+Development	diffutils	diffutils	Compare two local text files to understand changes.	diff -u old.txt new.txt
+Development	ripgrep	ripgrep	Search text in your local source tree.	rg -n 'TODO' ./src
+Files & archives	rsync	rsync	Preview a local copy operation without changing files.	rsync -avn ~/practice/ ~/backup/
+Linux basics	less	less	Scroll through a local text file.	less /etc/os-release
+Files & archives	gzip	gzip	Check the integrity of a gzip archive.	gzip -t archive.gz
+Files & archives	bzip2	bzip2	Check the integrity of a bzip2 archive.	bzip2 -t archive.bz2
+Files & archives	xz-utils	xz-utils	Check the integrity of an XZ archive.	xz -t archive.xz
+Files & archives	zstd	zstd	Check the integrity of a Zstandard archive.	zstd -t archive.zst
+Files & archives	lz4	lz4	Display the LZ4 compression utility version.	lz4 --version
+Development	shellcheck	shellcheck	Analyze a local shell script for common code problems.	shellcheck script.sh
+Network diagnostics	openssh-client	openssh-client	Display the installed SSH client version.	ssh -V
+Development	gawk	gawk	Extract a text field from a local file.	awk -F= '/^NAME=/{print $2}' /etc/os-release
+Linux basics	coreutils	coreutils	Display the GNU core utility version.	ls --version
+Files & archives	findutils	findutils	Find local text files by name.	find ~/practice -type f -name '*.txt'
+Development	python3-pip	python3-pip	Display Python's package installer version.	python3 -m pip --version
+Development	python3-venv	python3-venv	Create a separate Python project environment in your Linux home.	python3 -m venv ~/practice/venv
+Development	perl	perl	Run a short local Perl expression.	perl -e 'print "Hello Linux\n"'
+Development	ruby	ruby	Run a short local Ruby expression.	ruby -e 'puts "Hello Linux"'
+Development	gcc	gcc	Check the GCC compiler version.	gcc --version
+Development	clang	clang	Check the Clang compiler version.	clang --version
+Defensive analysis	gitleaks	gitleaks	Check the version of a defensive source-code secret scanner for your own repositories.	gitleaks version
+Development	patch	patch	Display the patch utility version before reviewing source changes.	patch --version
+System & packages	util-linux	util-linux	Display the disk-information utility version; actual Android device access is restricted.	lsblk --version
+Development	graphviz	graphviz	Display the graph visualization utility version.	dot -V
+Network diagnostics	net-tools	net-tools	Display the traditional network diagnostic utility version.	ifconfig --version
+Network diagnostics	iproute2	iproute2	Display the Linux routing and interface utility version.	ip -V
+Network diagnostics	iputils-ping	iputils-ping	Check localhost reachability; rootless permissions may limit ping.	ping -c 1 127.0.0.1
+Network diagnostics	whois	whois	Look up registration information for an example public domain.	whois example.com
+Network diagnostics	ipcalc	ipcalc	Calculate a documentation subnet and netmask offline; does not send packets.	ipcalc 192.0.2.0/28
+Network diagnostics	netmask	netmask	Convert an example documentation network to CIDR format offline.	netmask -n -c 192.0.2.0/28
+Network diagnostics	httpie	httpie	Inspect an HTTP response from a public example domain.	http HEAD https://example.com
+Network diagnostics	ssh	openssh-client	Inspect the SSH client version before connecting to your own system.	ssh -V
+File analysis	strings	binutils	Read printable strings in your own compiled program without executing it.	strings -n 8 program.elf
+Development	readelf	binutils	Inspect an executable header to understand architecture and format.	readelf -h program.elf
+Development	objdump	binutils	List sections of your own executable without running it.	objdump -h program.elf
+File analysis	Photorec	testdisk	File recovery utility. Display version; Android restricts physical disk access.	photorec /version
+File analysis	ddrescue	gddrescue	Inspect the version of the recovery tool before working with owned disk images.	ddrescue --version
+Files & archives	tar	tar	List the contents of your own archive without extracting it.	tar -tf practice.tar
+Files & archives	unrar	unrar-free	Show options for viewing or extracting RAR archives you own.	unrar-free --help
+Files & archives	ncdu	ncdu	Explore disk usage in your Linux home in read-only mode.	ncdu -r ~
+File analysis	mdbtools	mdbtools	List tables in a local Microsoft Access sample database you own.	mdb-tables example.mdb
+File analysis	mat2	mat2	Inspect metadata of a local file before deciding whether to remove metadata.	mat2 --show sample.pdf
+Cryptography	gpg	gpg	Verify the signature of a local downloaded file against a trusted key.	gpg --verify sample.sig sample.bin
+System	Lynis	lynis	Audit the configuration of your own Linux guest; rootless Android may restrict checks.	lynis audit system
+System	screen	screen	Display the terminal multiplexer version for local shell sessions.	screen --version
+File analysis	oletools	oletools	Inspect an Office document you own for macros without opening or executing it.	olevba --help
+Development	JADX	jadx	Read Android package analysis options for examining your own APK source.	jadx --help
+System	Trivy	trivy	Check the locally installed dependency and configuration audit utility version.	trivy --version

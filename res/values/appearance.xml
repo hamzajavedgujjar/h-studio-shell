@@ -1,0 +1,110 @@
+<resources>
+  <style name="Skin1Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#15568c</item>
+    <item name="android:colorBackground">#eef4fa</item>
+    <item name="android:colorBackgroundFloating">#eef4fa</item>
+    <item name="android:textColorPrimary">#142337</item>
+    <item name="android:textColorSecondary">#40556c</item>
+    <item name="android:colorControlNormal">#40556c</item>
+    <item name="android:colorControlActivated">#15568c</item>
+  </style>
+  <style name="Skin1Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#83cef9</item>
+    <item name="android:colorBackground">#101827</item>
+    <item name="android:colorBackgroundFloating">#101827</item>
+    <item name="android:textColorPrimary">#eef7ff</item>
+    <item name="android:textColorSecondary">#a9bdd5</item>
+    <item name="android:colorControlNormal">#a9bdd5</item>
+    <item name="android:colorControlActivated">#83cef9</item>
+  </style>
+  <style name="Skin2Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#65339d</item>
+    <item name="android:colorBackground">#efebf9</item>
+    <item name="android:colorBackgroundFloating">#efebf9</item>
+    <item name="android:textColorPrimary">#24163c</item>
+    <item name="android:textColorSecondary">#514168</item>
+    <item name="android:colorControlNormal">#514168</item>
+    <item name="android:colorControlActivated">#65339d</item>
+  </style>
+  <style name="Skin2Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#daafff</item>
+    <item name="android:colorBackground">#241a39</item>
+    <item name="android:colorBackgroundFloating">#241a39</item>
+    <item name="android:textColorPrimary">#fbf5ff</item>
+    <item name="android:textColorSecondary">#cdbbe8</item>
+    <item name="android:colorControlNormal">#cdbbe8</item>
+    <item name="android:colorControlActivated">#daafff</item>
+  </style>
+  <style name="Skin3Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#245e50</item>
+    <item name="android:colorBackground">#edf7f4</item>
+    <item name="android:colorBackgroundFloating">#edf7f4</item>
+    <item name="android:textColorPrimary">#15362f</item>
+    <item name="android:textColorSecondary">#385c54</item>
+    <item name="android:colorControlNormal">#385c54</item>
+    <item name="android:colorControlActivated">#245e50</item>
+  </style>
+  <style name="Skin3Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#b4efda</item>
+    <item name="android:colorBackground">#203a35</item>
+    <item name="android:colorBackgroundFloating">#203a35</item>
+    <item name="android:textColorPrimary">#edfcf6</item>
+    <item name="android:textColorSecondary">#bfdad0</item>
+    <item name="android:colorControlNormal">#bfdad0</item>
+    <item name="android:colorControlActivated">#b4efda</item>
+  </style>
+  <style name="Skin4Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#354658</item>
+    <item name="android:colorBackground">#e7ebef</item>
+    <item name="android:colorBackgroundFloating">#e7ebef</item>
+    <item name="android:textColorPrimary">#202b37</item>
+    <item name="android:textColorSecondary">#445361</item>
+    <item name="android:colorControlNormal">#445361</item>
+    <item name="android:colorControlActivated">#354658</item>
+  </style>
+  <style name="Skin4Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#d1dce8</item>
+    <item name="android:colorBackground">#26313e</item>
+    <item name="android:colorBackgroundFloating">#26313e</item>
+    <item name="android:textColorPrimary">#fafbff</item>
+    <item name="android:textColorSecondary">#c2ced9</item>
+    <item name="android:colorControlNormal">#c2ced9</item>
+    <item name="android:colorControlActivated">#d1dce8</item>
+  </style>
+  <style name="Skin5Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#263540</item>
+    <item name="android:colorBackground">#f3f4f6</item>
+    <item name="android:colorBackgroundFloating">#f3f4f6</item>
+    <item name="android:textColorPrimary">#18202a</item>
+    <item name="android:textColorSecondary">#47515d</item>
+    <item name="android:colorControlNormal">#47515d</item>
+    <item name="android:colorControlActivated">#263540</item>
+  </style>
+  <style name="Skin5Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#f2f5fa</item>
+    <item name="android:colorBackground">#10141d</item>
+    <item name="android:colorBackgroundFloating">#10141d</item>
+    <item name="android:textColorPrimary">#f2f5fa</item>
+    <item name="android:textColorSecondary">#b8c1ce</item>
+    <item name="android:colorControlNormal">#b8c1ce</item>
+    <item name="android:colorControlActivated">#f2f5fa</item>
+  </style>
+  <style name="Skin6Day" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+    <item name="android:colorAccent">#205d2b</item>
+    <item name="android:colorBackground">#e9f4e9</item>
+    <item name="android:colorBackgroundFloating">#e9f4e9</item>
+    <item name="android:textColorPrimary">#17331b</item>
+    <item name="android:textColorSecondary">#416147</item>
+    <item name="android:colorControlNormal">#416147</item>
+    <item name="android:colorControlActivated">#205d2b</item>
+  </style>
+  <style name="Skin6Night" parent="@android:style/Theme.Material.Dialog.Alert">
+    <item name="android:colorAccent">#9af5aa</item>
+    <item name="android:colorBackground">#132a19</item>
+    <item name="android:colorBackgroundFloating">#132a19</item>
+    <item name="android:textColorPrimary">#e8f9e9</item>
+    <item name="android:textColorSecondary">#a9d6b0</item>
+    <item name="android:colorControlNormal">#a9d6b0</item>
+    <item name="android:colorControlActivated">#9af5aa</item>
+  </style>
+</resources>
